@@ -141,7 +141,7 @@ export function TableProduct() {
                       borderRadius="18"
                       boxSize="60px"
                       objectFit="cover"
-                      src={`${baseURL}/images/product/${item.picture}`}
+                      src={item.picture}
                       alt={item.picture}
                     />
                   </Td>

@@ -150,7 +150,7 @@ export function FormProductEdit() {
                       borderRadius="18"
                       boxSize="400"
                       objectFit="cover"
-                      src={`${baseURL}/images/product/${item.picture}`}
+                      src={item.picture}
                       alt={item.picture}
                     />
                   )}
